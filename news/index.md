@@ -9,6 +9,7 @@ Current released version for university year 2025/2026.
 - Bug fix in CITATION file
 - Remove duplicated rows in `freMPL*.rda` files (around 9995 rows for
   each file)
+- Update the manual page of `beMTPL97`
 
 ### Datasets lists
 

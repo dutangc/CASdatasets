@@ -95,8 +95,8 @@ by country or region is given.
 
 - European Union:
 
-      - [`eutelematic13`](https://dutangc.github.io/CASdatasets/reference/eutelematic13.html): telematic insurance dataset.
-
+  - [`eutelematic13`](https://dutangc.github.io/CASdatasets/reference/eutelematic13.html):
+    telematic insurance dataset.
   - [`eudirectlapse`](https://dutangc.github.io/CASdatasets/reference/eudirectlapse.html):
     non-life insurance lapse dataset.
   - [`euhealthinsurance`](https://dutangc.github.io/CASdatasets/reference/euhealthinsurance.html):

@@ -1,5 +1,5 @@
 pandoc: 3.8.3
-pkgdown: 2.2.0
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   calibration_metrics_vignette: calibration_metrics_vignette.html
@@ -13,4 +13,4 @@ articles:
   usage_vignette: usage_vignette.html
   zero_inflated_vignette_freMTPL: zero_inflated_vignette_freMTPL.html
   zero_inflated_vignette: zero_inflated_vignette.html
-last_built: 2026-06-10T12:48Z
+last_built: 2026-12-13T07:42Z
