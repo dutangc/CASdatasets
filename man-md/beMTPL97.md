@@ -2,7 +2,24 @@
 
 ## Description
 
- The portfolio contains 163,212 unique policyholders, each observed during a period of exposure-to-risk expressed as the fraction of the year during which the policyholder was exposed to the risk of filing a claim. Claim information is known in the form of the number of claims filed and the total amount claimed (in euro) by a policyholder during the period of exposure. The data set lists five categorical, four continuous and two spatial risk factors, each of them informing about specific characteristics of the policy or the policyholder. A detailed discussion on the distribution of all variables is available in Henckaerts et al. (2018) and some code examples is available at [https://github.com/henckr/treeML](https://github.com/henckr/treeML).
+The portfolio contains 163,212 unique policyholders in 1997, each observed
+during a period of exposure-to-risk expressed as the fraction of the year during which the 
+policyholder was exposed to the risk of filing a claim. Claim information is known in the form
+of the number of claims filed and the total amount claimed (in euro) by a policyholder during
+the period of exposure.
+
+The total amount claimed is a mix of paid and incurred losses, in varying proportion 
+as the data set was extracted a few months after the end of the observation period 
+(no further information is available).
+
+The data set lists five categorical, four continuous and two spatial risk
+factors, each of them informing about specific characteristics of the policy or the policyholder.
+A detailed discussion on the distribution of all variables is available in Henckaerts et al. (2018)
+and some code examples is available at [https://github.com/henckr/treeML](https://github.com/henckr/treeML).
+
+Denuit and Lang (2004) consider here only moderate claims, i.e. observations for which 
+the log-amount lies below 15. They implicitly decide that being a large claim means exceeding exp(15) 
+and exclude those large claims from the analysis, keeping only the standard ones. 
 
 ```r
 data(beMTPL97)
